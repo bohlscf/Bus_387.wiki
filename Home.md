@@ -1,4 +1,4 @@
-Welcome to the Bus_387 wiki!
+**LED DANCE FLOOR**
 
 **Topography** - (what is in each block - shift registers)(cost) (what about the wires)
 
