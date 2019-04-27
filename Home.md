@@ -1,6 +1,7 @@
-**LED DANCE FLOOR**
+**3x3 LED DANCE FLOOR**
 
-**Topography** - (what is in each block - shift registers)(cost) (what about the wires)
+**Topography** - The topography used is an 'S' shaped figure with a controller at each block. 
+(what is in each block - shift registers)(cost) (what about the wires)
 
 **Protocol** - (written up protocol)(I^2C)(SPI)
 
