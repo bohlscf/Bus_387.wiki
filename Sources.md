@@ -1,0 +1,1 @@
+8 bit shift register [0.95](https://www.sparkfun.com/products/13699)
